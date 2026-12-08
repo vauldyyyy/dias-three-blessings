@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Invitation Preview · Dias Family</title>
+<title>Three Blessings · The Dias Family · 3 January 2027</title>
 <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{--gold:#b08a3e;--ink:#3a2e24}
@@ -292,16 +292,6 @@ function tick(){const ms=target-new Date(),el=document.getElementById('cd');
  el.innerHTML=`<div>${d}<small>DAYS</small></div><div>${h}<small>HOURS</small></div><div>${m}<small>MINS</small></div>`}
 tick();setInterval(tick,30000);
 </script>
-<div id="pv">PREVIEW · link expires 9 Dec, 12:40 AM</div>
-<div id="wm">PREVIEW</div>
-<div id="exp"><div><div style="font-family:'Pinyon Script';font-size:2.6rem;color:#e7cf96">Preview expired</div>
-<p style="margin-top:10px;color:#e9dfc8;font-size:1.1rem">This design preview was available for 24 hours.<br>Please contact the designer for the final invitation.</p></div></div>
-<style>
-#pv{position:fixed;top:0;left:0;right:0;z-index:50;text-align:center;padding:7px;background:rgba(155,34,54,.92);color:#fff;font-family:'Cinzel';font-size:.65rem;letter-spacing:.2em}
-#wm{position:fixed;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;pointer-events:none;font-family:'Cinzel';font-size:4.5rem;letter-spacing:.2em;color:rgba(120,90,40,.13);transform:rotate(-30deg)}
-#exp{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;text-align:center;padding:30px;background:radial-gradient(ellipse at 50% 20%,#3a4a66,#0f141e)}
-</style>
-<script>{const end=Date.parse('2026-12-08T19:10:44Z');function chk(){if(Date.now()>end){document.getElementById('exp').style.display='flex';['env','book','nav','hint'].forEach(i=>{const e=document.getElementById(i);if(e)e.remove()})}}chk();setInterval(chk,60000)}</script>
 <script>{const a=document.getElementById('bgm'),b=document.getElementById('snd');b.addEventListener('click',e=>{e.stopPropagation();if(a.paused){a.play().catch(()=>{});b.classList.remove('off')}else{a.pause();b.classList.add('off')}})}</script>
 </body>
 </html>
